@@ -1,0 +1,76 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #2c2c54, #40407a);
+  color: white;
+}
+
+/* Brand */
+.nav-brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffda79;
+}
+
+/* Links Container */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Links */
+.nav-links a {
+  color: #f1f2f6;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #7efff5;
+}
+
+/* Active Link */
+.active {
+  color: #ff7f50;
+  border-bottom: 2px solid #ff7f50;
+}
+
+/* Experiment Dropdown */
+.experiment-select {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #34ace0;
+  color: white;
+  cursor: pointer;
+}
+
+/* Auth Buttons */
+.btn-login {
+  background: #2ed573;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+}
+
+.btn-login:hover {
+  background: #1dd1a1;
+}
+
+.btn-logout {
+  background: #ff4757;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  background: #e84118;
+}

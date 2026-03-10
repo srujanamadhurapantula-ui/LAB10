@@ -1,0 +1,30 @@
+/* Basic App styles */
+.app-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #f8f6ff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(88, 72, 120, 0.18);
+}
+
+/* Navigation */
+nav {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #9b5de5;
+  background: #ffffff;
+}
+
+/* Nav list */
+nav ul {
+  display: flex;
+  gap: 15px;
+  padding: 0;
+}
+
+/* Main Content */
+.main-content {
+  padding: 10px 0;
+  color: #2d2a4a;
+}
